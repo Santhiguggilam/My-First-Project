@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Number Guessing Game</h1>
+
+        <p>Guess the secret number and win the game!</p>
+
+        <label for="difficulty">Select Difficulty:</label>
+
+        <select id="difficulty">
+            <option value="easy">Easy (1 - 10)</option>
+            <option value="medium">Medium (1 - 50)</option>
+            <option value="hard">Hard (1 - 100)</option>
+        </select>
+
+        <p id="range">Guess a number between 1 and 10</p>
+
+        <input
+            type="number"
+            id="guess"
+            placeholder="Enter your guess"
+        >
+
+        <button id="submitBtn" onclick="checkGuess()">
+            Submit Guess
+        </button>
+
+        <button onclick="restartGame()">
+            Restart Game
+        </button>
+
+        <h3 id="message">Start guessing!</h3>
+
+        <p>Attempts: <span id="attempts">0</span></p>
+        <p>Score: <span id="score">0</span></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
